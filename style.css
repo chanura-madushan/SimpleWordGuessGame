@@ -1,0 +1,116 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 95%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 4px;
+  color: #e94560;
+  margin-bottom: 1rem;
+}
+
+#hint-text {
+  color: #aaa;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+#hint { color: #f0a500; }
+
+#word-display {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.letter-box {
+  width: 36px;
+  height: 42px;
+  border-bottom: 3px solid #e94560;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+#lives-text {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+#lives { color: #e94560; font-weight: bold; }
+
+#keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 1.5rem;
+}
+
+.key {
+  background: #0f3460;
+  border: 1px solid #1a4a80;
+  color: #eee;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+}
+
+.key:hover:not(:disabled) { background: #e94560; }
+
+.key:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.key.correct { background: #2ecc71; border-color: #27ae60; }
+.key.wrong   { background: #555; border-color: #444; }
+
+#message {
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-height: 1.5rem;
+  color: #f0a500;
+}
+
+#restart-btn {
+  margin-top: 1rem;
+  background: #e94560;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+
+#restart-btn:hover { background: #c73652; }
